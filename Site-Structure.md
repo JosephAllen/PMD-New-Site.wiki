@@ -6,7 +6,7 @@ Proposed site menu Structure
   * Understanding Rulesets (Selecting the rules that should be executed, adjusting rule properties)
   * Best practices (see also current page: http://pmd.github.io/pmd-5.5.1/overview/bestpractices.html)
   * Existing Tools / Integrations (IDE plugins, build tool plugins, GUIs, ...)
-  * Getting Help / Reporting Bugs
+  * Getting Help / Reporting Bugs / FAQ
 * Developer Documentation
   * Howtos / Guides
     * New Language (for PMD or for CPD or both)
