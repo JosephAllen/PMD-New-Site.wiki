@@ -12,7 +12,10 @@ Proposed site menu Structure
     * New Language (for PMD or for CPD or both)
     * New Rule (XPath based or Java-based)
   * Using the Rule Designer tool
-    * Contributors Guide
+    *   Contributors Guide
+
+        See also https://help.github.com/articles/setting-guidelines-for-repository-contributors/
+
     * Code style
     * Setting up your IDE
     * Which repo to fork?
